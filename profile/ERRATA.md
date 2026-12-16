@@ -6,7 +6,7 @@
 This page documents known errors and corrections to the published textbook.
 
 ## Last Update
-October 2026
+December 2026
 
 ## Confirmed Corrections
 
@@ -15,8 +15,9 @@ October 2026
 | 3 | 46 | Equation 3.3 | $(T-1)'$ | $(T^{-1})'$ |
 | 11 | 188 | Table | After Reference animal 20, row is duplicated | Disregard that row |
 | 11 | 188 | Table | Selection animals IDs show as 25 to 30 | The correct IDs are 21 to 26 |
-| 11 | 201 | SNP-based G matrix | Typo in G[3,5] = 0.414 | Correct G[3,5] = 0.167 |
-
+| 11 | 201 | SNP-based G matrix | Typo in G [3,5] = 0.414 | Correct G [3,5] = 0.167 |
+| 12 | 224 | APY inverse matrix | Typo in G-APYinv [2,2] = 0.412 | Correct G-APYinv [2,2] = 10.618 |
+| 12 | 224 | List of DGVs | Typo, missing "-" for DGV of animal 17 (0.471) | Correct DGV is -0.471 |
 
 ## Reporting an Error
 
