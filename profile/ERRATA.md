@@ -13,8 +13,8 @@ October 2026
 | Chapter | Page | Location | Error | Correction |
 |---------|------|----------|-------|------------|
 | 3 | 46 | Equation 3.3 | $(T-1)'$ | $(T^{-1})'$ |
-| 11 | 188 | Table | After Reference animal 20 row is duplicated | Disregard that row |
-| 11 | 188 | Table | Selection animals ID as 25 to 30 | 21 to 26 |
+| 11 | 188 | Table | After Reference animal 20, row is duplicated | Disregard that row |
+| 11 | 188 | Table | Selection animals IDs show as 25 to 30 | The correct IDs are 21 to 26 |
 
 
 ## Reporting an Error
